@@ -1,0 +1,1 @@
+# syndikit-ai-apps
